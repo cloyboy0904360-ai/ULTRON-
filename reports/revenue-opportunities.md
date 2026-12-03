@@ -1,7 +1,7 @@
 # ULTRON Revenue Opportunity Research
 
 - **Collection status:** SUCCESS
-- **Collected at (UTC):** 2026-12-02T06:20:08.062000+00:00
+- **Collected at (UTC):** 2026-12-03T10:50:28.665488+00:00
 - **Feeds configured:** 4
 - **Unique opportunities retained:** 1
 - **Scoring:** evidence/actionability score out of 100; not a probability of winning.
