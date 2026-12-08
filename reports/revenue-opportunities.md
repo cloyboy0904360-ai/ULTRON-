@@ -1,9 +1,9 @@
 # ULTRON Revenue Opportunity Research
 
-- **Collection status:** FAILED
-- **Collected at (UTC):** 2026-12-07T22:17:12.231359+00:00
+- **Collection status:** SUCCESS
+- **Collected at (UTC):** 2026-12-08T21:01:34.495285+00:00
 - **Feeds configured:** 4
-- **Unique opportunities retained:** 1
+- **Unique opportunities retained:** 2
 - **Scoring:** evidence/actionability score out of 100; not a probability of winning.
 
 ## Financial distinction
@@ -15,14 +15,12 @@ Potential opportunity values are unverified advertised leads, not collected reve
 
 | Score | Opportunity | Advertised value (unverified) | Source |
 |---:|---|---:|---|
+| 85 | [How AI Data Annotation is Powering the Next Generation of AI Models - Analytics Insight](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFE2Q19LRFFqYU1HRFNRcGJqa2Mxc0FsM2d6ejJXVzNSZWFxeHFwcHpTQ1dEenhydVJub3JvWkNmZDBBOGIzXzl2d3ZwRVl2cDlHTzhHT0RCXzFnakRWVVRrdmZ6Q1JaZ1g4YXlCeFRBOGJjUzVoa3NGUFh6LUN0dTVmN2l3UmxoekRmSE5YbkZaZmlXOFlUTGVQTkJQVjlGSUNObWhCNTFnMGp2ZUwwVTFJQURrUFJmaVhyUm14Z0JGZ3l5NHFITGhFVllsSkFJMUHSAdIBQVVfeXFMTnBRNkNfS0RRamFNR0RTUXBiamtjMXNBbDNnenoyV1czUmVhcXhxcHB6U0NXRHp4cnVSbm9yb1pDZmQwQThiM185dnd2cEVZdnA5R084R09EQl8xZ2pEVlVUa3ZmekNSWmdYOGF5QnhUQThiY1M1aGtzRlBYei1DdHU1Zjdpd1JsaHpEZkhOWG5GWmZpVzhZVExlUE5CUFY5RklDTm1oQjUxZzBqdmVMMFUxSUFEa1BSZmlYclJteGdCRmd5eTRxSExoRVZZbEpBSTFB?oc=5) | Not stated | Google News — AI training and data tasks (discovery only) |
 | 70 | [UAE goes zero bureaucracy: Work permits just got easier - ARYnews.tv](https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1VHa3gzckx4OEtHUFcwQVJuVkJVYWhEWG1KN3d4RXVWeWJPeGxoU0FWanNUbXcwRERwSkNnYTVsSHYtLW55VHAtTmwwZi1qVzJTazFhcUp1R081M0NwNVQzMGRSNFRESGhCSXQ2WWJGeXBrMVRQbko4bHZsdw?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
 
 ## Collection errors
 
-- Google News — UK freelance contracts (discovery only) (https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 429: Too Many Requests
-- Google News — AI training and data tasks (discovery only) (https://news.google.com/rss/search?q=%22AI+data+annotation%22+OR+%22AI+training+jobs%22+UK+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 503: Service Unavailable
-- Google News — UK small business contracts (discovery only) (https://news.google.com/rss/search?q=%22small+business+contract%22+OR+%22supplier+opportunity%22+UK+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 503: Service Unavailable
-- Google News — UK public tenders for SMEs (discovery only) (https://news.google.com/rss/search?q=%22UK+tender+opportunity%22+OR+%22public+sector+contract%22+SME+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 503: Service Unavailable
+- None
 
 ## Required verification before acting
 
