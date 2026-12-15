@@ -33,7 +33,7 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-14T00:19:49.060658+00:00"
+    "last_seen_at": "2026-12-15T05:53:59.046163+00:00"
   },
   {
     "id": "ea7cec1812d8b4a5e87e4aea",
@@ -72,6 +72,24 @@
     "last_seen_at": "2026-11-21T16:29:40.541685+00:00"
   },
   {
+    "id": "239b2037636ae8ccb57cc342",
+    "external_id": "CBMirAFBVV95cUxQN0p4OVJ0Z0U0VkZoQWZxeFF6UFVOTEJLNXRuWjM2TUhZNklURmE4RE1vR3hlN3NXazg4eENPTW14cjEzdkllVS1Ra3lVWnQzRUdDX0szYS0xbjZwV2R2VXdDQzJWVlpGZ2hpMk5yMUk5STFJN0h1UlQ0aS1DeFJHcnV6VW9vLU9pSkQ1aUh4d0pkaGdNRnFkYXJqenp1TTByV0M4ZGk5SFZYMDNw",
+    "title": "BBC favourite announces departure after 37 years saying 'time is right' - EDP24",
+    "description": "BBC favourite announces departure after 37 years saying 'time is right' EDP24",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0p4OVJ0Z0U0VkZoQWZxeFF6UFVOTEJLNXRuWjM2TUhZNklURmE4RE1vR3hlN3NXazg4eENPTW14cjEzdkllVS1Ra3lVWnQzRUdDX0szYS0xbjZwV2R2VXdDQzJWVlpGZ2hpMk5yMUk5STFJN0h1UlQ0aS1DeFJHcnV6VW9vLU9pSkQ1aUh4d0pkaGdNRnFkYXJqenp1TTByV0M4ZGk5SFZYMDNw?oc=5",
+    "source_name": "Google News — UK freelance contracts (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-12T10:34:34+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 70,
+    "first_seen_at": "2026-12-15T05:53:59.046163+00:00",
+    "last_seen_at": "2026-12-15T05:53:59.046163+00:00"
+  },
+  {
     "id": "fa3c76250242948d90195c2f",
     "external_id": "CBMiQkFVX3lxTE1vbzNTcDBzemxYdG9UMlBLTWx3Y2h0OGFaWHZMN3A2eHhlZWduaERvRG5zaDFQaGp0Qnl0ZkhCVDdQZw",
     "title": "Worksome - External Workforce Management Platform - yespress.io",
@@ -87,6 +105,6 @@
     "status": "DISCOVERED",
     "score": 70,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-14T00:19:49.060658+00:00"
+    "last_seen_at": "2026-12-15T05:53:59.046163+00:00"
   }
 ]
