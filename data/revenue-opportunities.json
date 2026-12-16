@@ -33,7 +33,25 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-15T05:53:59.046163+00:00"
+    "last_seen_at": "2026-12-16T03:59:50.029529+00:00"
+  },
+  {
+    "id": "21a5f82340f509a6d3ba1511",
+    "external_id": "CBMiuwFBVV95cUxPbXpsS1JsejZPaTBEYkxLQ1A2YXN1MVJjaDRSY2lna0gyV19GWnE4ckJ0b2cxQ2tNbmp0RVQxRHpNaVdxOEVpRUJjNnd0UDlJanh1alFmVVFiQ2lDRTh3QlFWcFp0YkZTWjl4SEhsQ2FRT3BMX3RqMHk5cTBXN18xa2ZPREVrcFBMaFRUSDhSeVk5VzNOZXpDMzIyaVRyeU9KS1hHRFllYWVyODVVWHQzbnVUS1QwLU9Jd0k0",
+    "title": "BBC favourite announces departure after 37 years saying 'time is right' - Gazette and Herald",
+    "description": "BBC favourite announces departure after 37 years saying 'time is right' Gazette and Herald",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXpsS1JsejZPaTBEYkxLQ1A2YXN1MVJjaDRSY2lna0gyV19GWnE4ckJ0b2cxQ2tNbmp0RVQxRHpNaVdxOEVpRUJjNnd0UDlJanh1alFmVVFiQ2lDRTh3QlFWcFp0YkZTWjl4SEhsQ2FRT3BMX3RqMHk5cTBXN18xa2ZPREVrcFBMaFRUSDhSeVk5VzNOZXpDMzIyaVRyeU9KS1hHRFllYWVyODVVWHQzbnVUS1QwLU9Jd0k0?oc=5",
+    "source_name": "Google News — UK freelance contracts (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-12T10:34:34+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 85,
+    "first_seen_at": "2026-12-16T03:59:50.029529+00:00",
+    "last_seen_at": "2026-12-16T03:59:50.029529+00:00"
   },
   {
     "id": "ea7cec1812d8b4a5e87e4aea",
@@ -52,6 +70,24 @@
     "score": 85,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
     "last_seen_at": "2026-12-14T00:19:49.060658+00:00"
+  },
+  {
+    "id": "6420f8ef934563db3295b7dd",
+    "external_id": "CBMi1AFBVV95cUxPeEpEQ0dKUE1ZeHNERjBDcVFwRkxaQUFCeXUwTGJzc2ZvQTZkcXdIOE5DUUc2WGxaUUVmZVlXY3psS2VUS3htZjBTTWNmdGJyT0ZNUC0tcVdHdVBOWFlpVGRjUlFkcnFaMTFEYTdrZ1VwZE1OQkZlb0JYQkhzbmZRY1BLNEdjbmwyaVFBdE0ySjQ5am8tcnQ3NHNhRW0xSXQzT1Bpd0NjejNZVF9ORE56djRrR3VuUGxrWFpLaHRncnBLanlmVU9LbXR1YmtLZkpnSkJVZQ",
+    "title": "Our SME action plan update: helping SMEs win more public sector business - Wired-Gov",
+    "description": "Our SME action plan update: helping SMEs win more public sector business Wired-Gov",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeEpEQ0dKUE1ZeHNERjBDcVFwRkxaQUFCeXUwTGJzc2ZvQTZkcXdIOE5DUUc2WGxaUUVmZVlXY3psS2VUS3htZjBTTWNmdGJyT0ZNUC0tcVdHdVBOWFlpVGRjUlFkcnFaMTFEYTdrZ1VwZE1OQkZlb0JYQkhzbmZRY1BLNEdjbmwyaVFBdE0ySjQ5am8tcnQ3NHNhRW0xSXQzT1Bpd0NjejNZVF9ORE56djRrR3VuUGxrWFpLaHRncnBLanlmVU9LbXR1YmtLZkpnSkJVZQ?oc=5",
+    "source_name": "Google News — UK public tenders for SMEs (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22UK+tender+opportunity%22+OR+%22public+sector+contract%22+SME+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-15T16:22:32+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 85,
+    "first_seen_at": "2026-12-16T03:59:50.029529+00:00",
+    "last_seen_at": "2026-12-16T03:59:50.029529+00:00"
   },
   {
     "id": "29530bc2e5356d92b7bf3d21",
@@ -105,6 +141,6 @@
     "status": "DISCOVERED",
     "score": 70,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-15T05:53:59.046163+00:00"
+    "last_seen_at": "2026-12-16T03:59:50.029529+00:00"
   }
 ]
