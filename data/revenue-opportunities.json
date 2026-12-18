@@ -33,7 +33,7 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-17T15:29:48.862983+00:00"
+    "last_seen_at": "2026-12-18T15:29:57.375374+00:00"
   },
   {
     "id": "21a5f82340f509a6d3ba1511",
@@ -72,6 +72,24 @@
     "last_seen_at": "2026-12-14T00:19:49.060658+00:00"
   },
   {
+    "id": "897ab5f78e482f381a48d778",
+    "external_id": "CBMitwFBVV95cUxPZ2loTm9vNVh1T0FqZzkycUNRNXdrNnJfVk1TZXZSYkgxcmY0elZTRWFzWDcyNjlPaW9NS0VpV0dWQi05akExbTlhSktmYVNjeHhuaXZNTWl5WERQeVg3YWZfSVowVUFKRXJZWWdjM1FPUGR6NGM5SXRHTDZ2OU1IMmtCNldSSGxDTE9MYVg2Q3F5NThxYVpiWWE1SHN3MVdoOEFoaXFDUS1aUmRvRXlaeEUxaXlaTUE",
+    "title": "BBC favourite announces departure after 37 years saying 'time is right' - Alloa Advertiser",
+    "description": "BBC favourite announces departure after 37 years saying 'time is right' Alloa Advertiser",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2loTm9vNVh1T0FqZzkycUNRNXdrNnJfVk1TZXZSYkgxcmY0elZTRWFzWDcyNjlPaW9NS0VpV0dWQi05akExbTlhSktmYVNjeHhuaXZNTWl5WERQeVg3YWZfSVowVUFKRXJZWWdjM1FPUGR6NGM5SXRHTDZ2OU1IMmtCNldSSGxDTE9MYVg2Q3F5NThxYVpiWWE1SHN3MVdoOEFoaXFDUS1aUmRvRXlaeEUxaXlaTUE?oc=5",
+    "source_name": "Google News — UK freelance contracts (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-12T11:35:07+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 85,
+    "first_seen_at": "2026-12-18T15:29:57.375374+00:00",
+    "last_seen_at": "2026-12-18T15:29:57.375374+00:00"
+  },
+  {
     "id": "6420f8ef934563db3295b7dd",
     "external_id": "CBMi1AFBVV95cUxPeEpEQ0dKUE1ZeHNERjBDcVFwRkxaQUFCeXUwTGJzc2ZvQTZkcXdIOE5DUUc2WGxaUUVmZVlXY3psS2VUS3htZjBTTWNmdGJyT0ZNUC0tcVdHdVBOWFlpVGRjUlFkcnFaMTFEYTdrZ1VwZE1OQkZlb0JYQkhzbmZRY1BLNEdjbmwyaVFBdE0ySjQ5am8tcnQ3NHNhRW0xSXQzT1Bpd0NjejNZVF9ORE56djRrR3VuUGxrWFpLaHRncnBLanlmVU9LbXR1YmtLZkpnSkJVZQ",
     "title": "Our SME action plan update: helping SMEs win more public sector business - Wired-Gov",
@@ -87,7 +105,7 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-16T03:59:50.029529+00:00",
-    "last_seen_at": "2026-12-17T15:29:48.862983+00:00"
+    "last_seen_at": "2026-12-18T15:29:57.375374+00:00"
   },
   {
     "id": "29530bc2e5356d92b7bf3d21",
@@ -141,6 +159,24 @@
     "status": "DISCOVERED",
     "score": 70,
     "first_seen_at": "2026-12-13T00:45:20.642956+00:00",
-    "last_seen_at": "2026-12-17T15:29:48.862983+00:00"
+    "last_seen_at": "2026-12-18T15:29:57.375374+00:00"
+  },
+  {
+    "id": "01111dbcce45e6d15cc6bb11",
+    "external_id": "CBMimAFBVV95cUxNWnQtSVFSVFdPTzJwUnpuSmZod1U2Tmc2N2J6UkVuVkh5N3d1eGdBS0JHLWN0NHJMZlp5bEQyUHdxUnNTZldPcXFaZUFZTXlNLTdHdXhUaGxmdUZNVUM4YmRDZHRhRDZYU0RhUGJubVJweVV3YnBES2k0MUpIdjV2aDQwdEJ4UE10MWZlMHdjaXY4ZkdUUGxZcg",
+    "title": "35% Say AI Cut Freelance Work At Their Small Firm, Survey Finds - Minonline",
+    "description": "35% Say AI Cut Freelance Work At Their Small Firm, Survey Finds Minonline",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnQtSVFSVFdPTzJwUnpuSmZod1U2Tmc2N2J6UkVuVkh5N3d1eGdBS0JHLWN0NHJMZlp5bEQyUHdxUnNTZldPcXFaZUFZTXlNLTdHdXhUaGxmdUZNVUM4YmRDZHRhRDZYU0RhUGJubVJweVV3YnBES2k0MUpIdjV2aDQwdEJ4UE10MWZlMHdjaXY4ZkdUUGxZcg?oc=5",
+    "source_name": "Google News — UK freelance contracts (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-16T19:44:58+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 70,
+    "first_seen_at": "2026-12-18T15:29:57.375374+00:00",
+    "last_seen_at": "2026-12-18T15:29:57.375374+00:00"
   }
 ]
