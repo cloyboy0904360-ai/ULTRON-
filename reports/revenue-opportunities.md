@@ -1,9 +1,9 @@
 # ULTRON Revenue Opportunity Research
 
 - **Collection status:** SUCCESS
-- **Collected at (UTC):** 2026-12-18T15:29:57.375374+00:00
+- **Collected at (UTC):** 2026-12-19T14:48:43.342085+00:00
 - **Feeds configured:** 4
-- **Unique opportunities retained:** 10
+- **Unique opportunities retained:** 11
 - **Scoring:** evidence/actionability score out of 100; not a probability of winning.
 
 ## Financial distinction
@@ -21,6 +21,7 @@ Potential opportunity values are unverified advertised leads, not collected reve
 | 85 | [BBC favourite announces departure after 37 years saying 'time is right' - Times & Star](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFNiOXQwUXJKM3B1cXJpQXRucV9veVpGUzY2Y2ZMWk5Pc0tlQUFvdzMwVlVMMnVKUXhmUXEzTnl5RUM3ZVZINzF4dE5zeUZaX1VCQXd2OGtjcVg3Zl9mc1hfelZLNXBSMjVGSm9oUGhQSXpnUDlaOURZQk5XZmJCNjRGSFdLZTJySTZjM0YzUlR4eGdZUllfSVNHS2xhY0hqRzNzNmRERVlYd0h6WUhqNDRVVGRwZw?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
 | 85 | [BBC favourite announces departure after 37 years saying 'time is right' - Alloa Advertiser](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2loTm9vNVh1T0FqZzkycUNRNXdrNnJfVk1TZXZSYkgxcmY0elZTRWFzWDcyNjlPaW9NS0VpV0dWQi05akExbTlhSktmYVNjeHhuaXZNTWl5WERQeVg3YWZfSVowVUFKRXJZWWdjM1FPUGR6NGM5SXRHTDZ2OU1IMmtCNldSSGxDTE9MYVg2Q3F5NThxYVpiWWE1SHN3MVdoOEFoaXFDUS1aUmRvRXlaeEUxaXlaTUE?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
 | 85 | [Our SME action plan update: helping SMEs win more public sector business - Wired-Gov](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeEpEQ0dKUE1ZeHNERjBDcVFwRkxaQUFCeXUwTGJzc2ZvQTZkcXdIOE5DUUc2WGxaUUVmZVlXY3psS2VUS3htZjBTTWNmdGJyT0ZNUC0tcVdHdVBOWFlpVGRjUlFkcnFaMTFEYTdrZ1VwZE1OQkZlb0JYQkhzbmZRY1BLNEdjbmwyaVFBdE0ySjQ5am8tcnQ3NHNhRW0xSXQzT1Bpd0NjejNZVF9ORE56djRrR3VuUGxrWFpLaHRncnBLanlmVU9LbXR1YmtLZkpnSkJVZQ?oc=5) | Not stated | Google News — UK public tenders for SMEs (discovery only) |
+| 85 | [Top 5 Sama (Samasource) Alternatives for AI Data Annotation and Labeling in 2026 - Analytics Insight](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaVdRX25MU1RBQmtfbUNqNWhhQ29FTkR5emoxU21UR0ZaWjRsQlJXUm5HTldqa2N4ZzExeS16N0xlWFhBVVdyam1rOWlsSXI5STBwNW9aYTlQOWU3NjhZSWUyQTZVTW1DNUdRaS15X0xLWFNTR2YtR2RKYnhlb0VxeFpjcXY2T29yN005ZnFRT19PMHVFWUQwSjFGY2Fpd1hmeUpQaE9KTFN2b2VnLW1BRU5TWHM5NFZfREJZUWRhY094RDZ3MUYzWmZtdDUzLWEx0gHeAUFVX3lxTE5pbDNUOTg5ZkxWQWVaenROSHNIZE5RMlFGNWdiMjF3WU9pQXh3ZWIxaF9DMG5iM0J4aGF6Q05mdWNZLThSQjl5MzVOcXJPRW9nbi1KeVhabWlHVWlzSTJhLWhPbXlWbzhmdy00UWtQRFdJMV9iZElVeGtmcnlFM0Fod0xZdndpQ2dnLTB4VnJUSG5xYldSY0pWVDhuM1J3ZU1YSWQ3X1BBMERoWFU3ZEVGUTByMzlTX0laeXp0SUlkM2JvSm41eXV0ODBQdGd3S3RGNUlYSjYyYXdDUjBHZw?oc=5) | Not stated | Google News — AI training and data tasks (discovery only) |
 | 70 | [UAE goes zero bureaucracy: Work permits just got easier - ARYnews.tv](https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1VHa3gzckx4OEtHUFcwQVJuVkJVYWhEWG1KN3d4RXVWeWJPeGxoU0FWanNUbXcwRERwSkNnYTVsSHYtLW55VHAtTmwwZi1qVzJTazFhcUp1R081M0NwNVQzMGRSNFRESGhCSXQ2WWJGeXBrMVRQbko4bHZsdw?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
 | 70 | [BBC favourite announces departure after 37 years saying 'time is right' - EDP24](https://news.google.com/rss/articles/CBMirAFBVV95cUxQN0p4OVJ0Z0U0VkZoQWZxeFF6UFVOTEJLNXRuWjM2TUhZNklURmE4RE1vR3hlN3NXazg4eENPTW14cjEzdkllVS1Ra3lVWnQzRUdDX0szYS0xbjZwV2R2VXdDQzJWVlpGZ2hpMk5yMUk5STFJN0h1UlQ0aS1DeFJHcnV6VW9vLU9pSkQ1aUh4d0pkaGdNRnFkYXJqenp1TTByV0M4ZGk5SFZYMDNw?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
 | 70 | [Worksome - External Workforce Management Platform - yespress.io](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vbzNTcDBzemxYdG9UMlBLTWx3Y2h0OGFaWHZMN3A2eHhlZWduaERvRG5zaDFQaGp0Qnl0ZkhCVDdQZw?oc=5) | Not stated | Google News — UK freelance contracts (discovery only) |
