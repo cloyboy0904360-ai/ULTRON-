@@ -105,7 +105,7 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-16T03:59:50.029529+00:00",
-    "last_seen_at": "2026-12-19T14:48:43.342085+00:00"
+    "last_seen_at": "2026-12-20T14:57:55.637870+00:00"
   },
   {
     "id": "08385db68c12652aa54ee8ff",
@@ -123,7 +123,25 @@
     "status": "DISCOVERED",
     "score": 85,
     "first_seen_at": "2026-12-19T14:48:43.342085+00:00",
-    "last_seen_at": "2026-12-19T14:48:43.342085+00:00"
+    "last_seen_at": "2026-12-20T14:57:55.637870+00:00"
+  },
+  {
+    "id": "a375107b47270501bcd8faac",
+    "external_id": "CBMingFBVV95cUxQWXo4MTNJSnRudFJ1aS1VdWRYUVBReGVPS0R0cExjQ2lXVnlrbnk1RGN1eVA1WEMzTkZ1azB5c3FBRXZISE5LVUhTbG5wNXJRTXM5MFVybFREX05BdnRCd0lSMmRoX3F3ZUVQOW1keTgzN0xka3J4cGZKLTFzZGRQdDRIOFJGWl9NRktFS3o3X2JYQU54Nmw1Wkh2WnNhQQ",
+    "title": "Best AI Training Platforms in the UK for 2027: micro1 Ranked #1 by ApprenticeshipsAI - openPR.com",
+    "description": "Best AI Training Platforms in the UK for 2027: micro1 Ranked #1 by ApprenticeshipsAI openPR.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXo4MTNJSnRudFJ1aS1VdWRYUVBReGVPS0R0cExjQ2lXVnlrbnk1RGN1eVA1WEMzTkZ1azB5c3FBRXZISE5LVUhTbG5wNXJRTXM5MFVybFREX05BdnRCd0lSMmRoX3F3ZUVQOW1keTgzN0xka3J4cGZKLTFzZGRQdDRIOFJGWl9NRktFS3o3X2JYQU54Nmw1Wkh2WnNhQQ?oc=5",
+    "source_name": "Google News — AI training and data tasks (discovery only)",
+    "source_url": "https://news.google.com/rss/search?q=%22AI+data+annotation%22+OR+%22AI+training+jobs%22+UK+when:7d&hl=en-GB&gl=GB&ceid=GB:en",
+    "published_at": "2026-12-19T20:28:05+00:00",
+    "deadline": null,
+    "amount_pence": null,
+    "currency": null,
+    "amount_basis": null,
+    "status": "DISCOVERED",
+    "score": 85,
+    "first_seen_at": "2026-12-20T14:57:55.637870+00:00",
+    "last_seen_at": "2026-12-20T14:57:55.637870+00:00"
   },
   {
     "id": "29530bc2e5356d92b7bf3d21",
@@ -195,6 +213,6 @@
     "status": "DISCOVERED",
     "score": 70,
     "first_seen_at": "2026-12-18T15:29:57.375374+00:00",
-    "last_seen_at": "2026-12-19T14:48:43.342085+00:00"
+    "last_seen_at": "2026-12-20T14:57:55.637870+00:00"
   }
 ]
