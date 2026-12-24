@@ -1,7 +1,7 @@
 # ULTRON Revenue Opportunity Research
 
-- **Collection status:** PARTIAL
-- **Collected at (UTC):** 2026-12-23T16:07:09.176281+00:00
+- **Collection status:** SUCCESS
+- **Collected at (UTC):** 2026-12-24T16:00:12.713827+00:00
 - **Feeds configured:** 4
 - **Unique opportunities retained:** 12
 - **Scoring:** evidence/actionability score out of 100; not a probability of winning.
@@ -30,7 +30,7 @@ Potential opportunity values are unverified advertised leads, not collected reve
 
 ## Collection errors
 
-- Google News — UK public tenders for SMEs (discovery only) (https://news.google.com/rss/search?q=%22UK+tender+opportunity%22+OR+%22public+sector+contract%22+SME+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 429: Too Many Requests
+- None
 
 ## Required verification before acting
 
