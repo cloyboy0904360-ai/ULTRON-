@@ -101,9 +101,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise PermissionDeniedError(f"Scope '{scope}' required")
 
     def principal(x_api_key: str | None = Header(default=None)) -> Principal:
-        if not auth.enabled:
-            # Development mode: no keys configured, allow but mark unauthenticated.
-            return Principal(key_digest="dev", scopes=frozenset({"*"}))
+        # Fail closed in every environment. Health/readiness remain public;
+        # all operational and business data routes require a configured key.
         return auth.authenticate(x_api_key)
 
     # ------------------------------------------------------------- health
@@ -134,13 +133,17 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         )
 
     @app.get("/operations")
-    def list_operations(status: str | None = None) -> list[dict[str, Any]]:
-        return operations.list(
-            OperationStatus(status) if status else None
-        )
+    def list_operations(
+        status: str | None = None, p: Principal = Depends(principal)
+    ) -> list[dict[str, Any]]:
+        _require(p, "operations:read")
+        return operations.list(OperationStatus(status) if status else None)
 
     @app.get("/operations/{operation_id}")
-    def get_operation(operation_id: str) -> dict[str, Any]:
+    def get_operation(
+        operation_id: str, p: Principal = Depends(principal)
+    ) -> dict[str, Any]:
+        _require(p, "operations:read")
         return operations.get(operation_id)
 
     @app.post("/operations/{operation_id}/transition")
