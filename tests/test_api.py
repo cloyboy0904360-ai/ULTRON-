@@ -7,8 +7,11 @@ from ultron.config import Settings
 
 @pytest.fixture()
 def client(tmp_path):
-    settings = Settings(database_path=str(tmp_path / "api.db"))
-    with TestClient(create_app(settings)) as test_client:
+    settings = Settings(
+        database_path=str(tmp_path / "api.db"),
+        api_keys=("test-key:operations:read,operations:write,revenue:write,revenue:read",),
+    )
+    with TestClient(create_app(settings), headers={"X-API-Key": "test-key"}) as test_client:
         yield test_client
 
 
@@ -66,6 +69,16 @@ def test_duplicate_idempotency_key_conflict(client):
 
 def test_unknown_operation_is_404(client):
     assert client.get("/operations/nope").status_code == 404
+
+
+def test_missing_api_key_configuration_fails_closed(tmp_path):
+    settings = Settings(database_path=str(tmp_path / "unconfigured.db"))
+    with TestClient(create_app(settings)) as unconfigured:
+        assert unconfigured.get("/health").status_code == 200
+        assert unconfigured.get("/operations").status_code == 401
+        assert unconfigured.post(
+            "/operations", json={"description": "x", "owner": "a"}
+        ).status_code == 401
 
 
 def test_auth_required_when_keys_configured(secured_client):
