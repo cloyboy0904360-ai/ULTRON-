@@ -24,8 +24,12 @@ ultron/
 ├── research.py         Free RSS collection, evidence scoring and reports
 ├── adapters/          GitHub, Asana, Make, Shopify, Stripe, eBay
 ├── api/app.py         FastAPI routes (thin; rules live in the engine)
+├── agents.py          Seven-role workforce registry
+├── executor.py        Evidence-gated task handler executor
 └── jobs/scheduler.py  Background jobs tracked as operations
 scripts/
+├── backup_db.py            Verified SQLite backup utility
+├── daily_report.py         Aggregate daily operations report
 └── pr_review_to_asana.py   PR-review → Asana follow-up (used by the workflow)
 tests/                 pytest suite
 ```
@@ -41,7 +45,7 @@ pip install -r requirements-dev.txt    # + pytest, httpx for tests
 
 ```bash
 export ULTRON_DATABASE_PATH=/var/lib/ultron/ultron.db
-export ULTRON_API_KEYS="key1:operations:write,key2:revenue:write,revenue:read"  # required in production
+export ULTRON_API_KEYS="operator:operations:read,operations:write,revenue:write,revenue:read;approver:operations:write,operations:approve"  # required for operational routes
 uvicorn ultron.api.app:create_app --factory --port 8000
 ```
 
@@ -52,7 +56,7 @@ Health: `GET /health` (liveness), `GET /ready` (database + integration status).
 | Variable | Required | Purpose |
 |---|---|---|
 | `ULTRON_DATABASE_PATH` | no (default `ultron.db`) | SQLite file location |
-| `ULTRON_API_KEYS` | in production | Comma-separated `key:scope,scope` entries |
+| `ULTRON_API_KEYS` | in production | Semicolon-separated `key:scope,scope` entries |
 | `ULTRON_ENV` | no | `development` | `test` | `staging` | `production` |
 | `ULTRON_LOG_LEVEL` | no | Python logging level |
 | `ULTRON_HTTP_TIMEOUT_SECONDS` | no | Adapter request timeout (default 15) |
@@ -63,6 +67,7 @@ Invalid configuration fails fast at startup with every problem listed.
 
 ## Core rules enforced by code (and tests)
 
+- An operation requiring approval needs a separate authenticated key with `operations:approve`; caller-supplied approver names do not grant authority.
 - An operation can only be `VERIFIED` after all seven completion gates
   passed in order, each with evidence.
 - Potential revenue (estimates, proposals, issued invoices) is separate
@@ -95,6 +100,18 @@ feed content may omit the original article body. Verify every lead against
 its original source before acting. The report keeps advertised opportunity
 values separate from collected revenue; the payment ledger is not connected
 in this first version. See [docs/revenue-research.md](docs/revenue-research.md).
+
+## Workforce task routing and runtime
+
+The workforce layer exposes seven deterministic roles (NOVA, FORGE, PM, GUARDIAN, FINANCE, SALES and OPS) through authenticated API routes. Tasks are persisted as operations, and the executor reports BLOCKED when no reviewed handler is registered; role names do not imply independent autonomous LLM agents.
+
+- `GET /agents` requires `operations:read`.
+- Task assignment and execution require `operations:write`.
+- Approval-required transitions require a separate `operations:approve` key; the authenticated key determines the approver identity.
+- The API fails closed when no API keys are configured. Only `/health` and `/ready` remain public.
+- SQLite backup and daily reporting scripts are included. The Docker Compose runtime provides the API, local backup and report services; local backups are not an off-host disaster-recovery copy.
+
+See [docs/workforce.md](docs/workforce.md), [docs/task-execution.md](docs/task-execution.md) and [docs/runtime-operations.md](docs/runtime-operations.md). Production host configuration, external task handlers, off-host backups and real provider credentials remain separate release gates.
 
 ## GitHub PR review → Asana
 
