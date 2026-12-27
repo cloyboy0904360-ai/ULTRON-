@@ -144,9 +144,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise PermissionDeniedError(f"Scope '{scope}' required")
 
     def principal(x_api_key: str | None = Header(default=None)) -> Principal:
-        if not auth.enabled:
-            # Development mode: no keys configured, allow but mark unauthenticated.
-            return Principal(key_digest="dev", scopes=frozenset({"*"}))
+        # Fail closed in every environment. Health/readiness remain public;
+        # all operational and business data routes require a configured key.
         return auth.authenticate(x_api_key)
 
     # ------------------------------------------------------------- health
