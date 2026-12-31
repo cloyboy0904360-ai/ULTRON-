@@ -1,7 +1,7 @@
 # ULTRON Revenue Opportunity Research
 
-- **Collection status:** PARTIAL
-- **Collected at (UTC):** 2026-12-30T16:41:14.303734+00:00
+- **Collection status:** SUCCESS
+- **Collected at (UTC):** 2026-12-31T16:53:32.385797+00:00
 - **Feeds configured:** 4
 - **Unique opportunities retained:** 14
 - **Scoring:** evidence/actionability score out of 100; not a probability of winning.
@@ -32,7 +32,7 @@ Potential opportunity values are unverified advertised leads, not collected reve
 
 ## Collection errors
 
-- Google News — UK freelance contracts (discovery only) (https://news.google.com/rss/search?q=%22freelance+contract%22+OR+%22paid+freelance+work%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en): HTTPError: HTTP Error 429: Too Many Requests
+- None
 
 ## Required verification before acting
 
